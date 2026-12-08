@@ -7,7 +7,7 @@
 ## Why Data? Before Writing Any Code…
 
 <p align="center">
-  <img src="images/Module_3_Opening_Florence.jpg"
+  <img src="images/Module_3_Opening_Florence_Nightingale.jpg"
        alt="Florence Nightingale (1820–1910): in the Crimean War she showed that disease from poor sanitation, not battle wounds, killed most soldiers in her hospital. The death rate fell from 42.7% to 2.2%. Her chief weapon was data, drawn as graphs that even generals and Parliament could understand."
        width="85%">
 </p>
