@@ -68,7 +68,11 @@ library(lubridate)
 # c) Using across(), count the missing values in EVERY column.
 #    Which column has missing values, and how many?
 
-
+df <- read_csv('EC_teaching.csv')
+df <- df |> 
+  rename(LE_filled = LE.filled)
+ df |> 
+  summarise(across(everything(), ~ sum(is.na(.))))
 
 
 # Answer (c):
@@ -82,9 +86,14 @@ library(lubridate)
 #    Ta between -5 and 0 degrees C.
 # c) What percentage of all winter hours is that?
 
+dfw <- df |> 
+   mutate(season = case_when(
+     month(timestamp) %in% c(12,1,2) ~"Winter"
+   ))
 
-
-
+dfwh <- dfw |> 
+  mutate( cold = hour(timestamp) %in% between(Ta, -5,0)) 
+sum(dfwh$cold) /sum(nrow(dfwh))*100
 # Answer:
 
 
@@ -96,7 +105,8 @@ library(lubridate)
 # b) Look at the date of the rainiest hour. Does it connect to
 #    anything we found in the Heatwave Detective lessons?
 
-
+df |> select(timestamp, prec_mm, Ta, RH, ws) |> 
+  slice_max(prec_mm, n =3)
 
 
 # Answer (b):
