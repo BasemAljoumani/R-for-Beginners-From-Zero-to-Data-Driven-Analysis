@@ -2,7 +2,7 @@
 # Module 3 — Mini-Assessment: The Berlin Climate Case
 # Module 3: Data Visualization with ggplot2
 # Course: R for Beginners — From Zero to Data-Driven Analysis
-# Dr. Basem Aljoumani
+# Dr. Basem Aljoumani 
 #
 # Dataset: EC_teaching
 # Urban Climate Flux Tower, Berlin, Germany, 2019
